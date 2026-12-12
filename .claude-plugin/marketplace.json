@@ -1,0 +1,14 @@
+{
+	"name": "trustindex",
+	"description": "The Trustindex plugin: add your Trustindex review widgets to your website.",
+	"owner": {
+		"name": "Trustindex",
+		"email": "support@trustindex.io"
+	},
+	"plugins": [
+		{
+			"name": "trustindex",
+			"source": "./"
+		}
+	]
+}

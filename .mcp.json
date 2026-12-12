@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"trustindex": {
+			"type": "http",
+			"url": "https://public.trustindex.io/mcp"
+		}
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"name": "trustindex",
+	"displayName": "Trustindex",
+	"description": "Add your Trustindex review widgets to your website: find a widget of your Trustindex account, get its embed code and add it to your site's code, or find out where to paste it in your site builder.",
+	"version": "1.0.0",
+	"author": {
+		"name": "Trustindex",
+		"email": "support@trustindex.io",
+		"url": "https://www.trustindex.io/"
+	},
+	"homepage": "https://www.trustindex.io/",
+	"repository": "https://github.com/Trustindex-io/claude-plugin",
+	"license": "Apache-2.0",
+	"keywords": [
+		"reviews",
+		"review widget",
+		"customer reviews",
+		"google reviews",
+		"testimonials",
+		"social proof",
+		"embed code",
+		"website"
+	],
+	"icon": "./assets/icon.svg",
+	"documentationUrl": "https://github.com/Trustindex-io/claude-plugin/blob/main/DOCUMENTATION.md",
+	"supportUrl": "https://www.trustindex.io/contact/",
+	"privacyPolicyUrl": "https://www.trustindex.io/privacy-policy/",
+	"termsOfServiceUrl": "https://www.trustindex.io/terms-of-use/"
+}
